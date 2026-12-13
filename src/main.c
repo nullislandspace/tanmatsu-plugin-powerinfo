@@ -69,7 +69,7 @@ static int status_widget_callback(pax_buf_t* buffer, int x_right, int y, int hei
 static const plugin_info_t plugin_info = {
     .name = "Power Info",
     .slug = "at.cavac.powerinfo",
-    .version = "1.0.0",
+    .version = "3.0.0",
     .author = "Rene Schickbauer",
     .description = "Displays system voltage in status bar",
     .api_version = TANMATSU_PLUGIN_API_VERSION,
@@ -131,7 +131,6 @@ static const plugin_entry_t entry = {
     .menu_render = NULL,
     .menu_select = NULL,
     .service_run = plugin_service_run,
-    .hook_event = NULL,
 };
 
 // Register this plugin with the host
